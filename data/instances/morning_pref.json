@@ -1,0 +1,98 @@
+{
+  "name": "morning_pref",
+  "events": [
+    {
+      "name": "standup_m",
+      "start_slot": 20,
+      "end_slot": 21,
+      "category": "work"
+    },
+    {
+      "name": "standup_t",
+      "start_slot": 68,
+      "end_slot": 69,
+      "category": "work"
+    },
+    {
+      "name": "yoga",
+      "start_slot": 84,
+      "end_slot": 86,
+      "category": "exercise"
+    },
+    {
+      "name": "dentist",
+      "start_slot": 172,
+      "end_slot": 174,
+      "category": "errand"
+    }
+  ],
+  "tasks": [
+    {
+      "name": "cs221_hw",
+      "num_sessions": 3,
+      "session_slots": 4,
+      "deadline_slot": 236,
+      "priority": 3,
+      "category": "study",
+      "earliest_start_slot": 0
+    },
+    {
+      "name": "lecture",
+      "num_sessions": 2,
+      "session_slots": 2,
+      "deadline_slot": 188,
+      "priority": 2,
+      "category": "study",
+      "earliest_start_slot": 0
+    },
+    {
+      "name": "project_a",
+      "num_sessions": 2,
+      "session_slots": 3,
+      "deadline_slot": 228,
+      "priority": 2,
+      "category": "work",
+      "earliest_start_slot": 0
+    },
+    {
+      "name": "morning_run",
+      "num_sessions": 2,
+      "session_slots": 2,
+      "deadline_slot": 332,
+      "priority": 1,
+      "category": "exercise",
+      "earliest_start_slot": 0
+    },
+    {
+      "name": "grocery",
+      "num_sessions": 1,
+      "session_slots": 2,
+      "deadline_slot": 328,
+      "priority": 1,
+      "category": "errand",
+      "earliest_start_slot": 0
+    }
+  ],
+  "preferences": {
+    "sleep_start": 46,
+    "sleep_end": 14,
+    "work_window_start": 16,
+    "work_window_end": 44,
+    "late_night_cutoff": 44,
+    "morning_categories": [
+      "study",
+      "work"
+    ],
+    "morning_cutoff": 24,
+    "gym_target_per_week": 3,
+    "weights": {
+      "w_priority_completed": 10.0,
+      "w_deadline_met": 5.0,
+      "w_gym_attendance": 8.0,
+      "w_late_night": 4.0,
+      "w_fragmentation": 1.0,
+      "w_context_switch": 0.5,
+      "w_morning_violation": 6.0
+    }
+  }
+}

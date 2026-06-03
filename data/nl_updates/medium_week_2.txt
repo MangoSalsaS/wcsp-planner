@@ -1,0 +1,4 @@
+# medium_week_2 scenario updates
+cancel design_rev
+extend brunch by 1h
+add wed_lunch at 12pm on wed for 1h as meal

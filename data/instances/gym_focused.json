@@ -1,0 +1,98 @@
+{
+  "name": "gym_focused",
+  "events": [
+    {
+      "name": "standup_m",
+      "start_slot": 20,
+      "end_slot": 21,
+      "category": "work"
+    },
+    {
+      "name": "standup_w",
+      "start_slot": 116,
+      "end_slot": 117,
+      "category": "work"
+    },
+    {
+      "name": "standup_f",
+      "start_slot": 212,
+      "end_slot": 213,
+      "category": "work"
+    },
+    {
+      "name": "team_sync",
+      "start_slot": 174,
+      "end_slot": 176,
+      "category": "work"
+    }
+  ],
+  "tasks": [
+    {
+      "name": "cs221_hw",
+      "num_sessions": 2,
+      "session_slots": 4,
+      "deadline_slot": 236,
+      "priority": 3,
+      "category": "study",
+      "earliest_start_slot": 0
+    },
+    {
+      "name": "project_a",
+      "num_sessions": 2,
+      "session_slots": 3,
+      "deadline_slot": 228,
+      "priority": 2,
+      "category": "work",
+      "earliest_start_slot": 0
+    },
+    {
+      "name": "morning_run",
+      "num_sessions": 4,
+      "session_slots": 2,
+      "deadline_slot": 332,
+      "priority": 2,
+      "category": "exercise",
+      "earliest_start_slot": 0
+    },
+    {
+      "name": "yoga_at_home",
+      "num_sessions": 2,
+      "session_slots": 2,
+      "deadline_slot": 332,
+      "priority": 1,
+      "category": "exercise",
+      "earliest_start_slot": 0
+    },
+    {
+      "name": "grocery",
+      "num_sessions": 1,
+      "session_slots": 2,
+      "deadline_slot": 328,
+      "priority": 1,
+      "category": "errand",
+      "earliest_start_slot": 0
+    }
+  ],
+  "preferences": {
+    "sleep_start": 46,
+    "sleep_end": 14,
+    "work_window_start": 16,
+    "work_window_end": 44,
+    "late_night_cutoff": 44,
+    "morning_categories": [
+      "study",
+      "work"
+    ],
+    "morning_cutoff": 24,
+    "gym_target_per_week": 4,
+    "weights": {
+      "w_priority_completed": 10.0,
+      "w_deadline_met": 5.0,
+      "w_gym_attendance": 12.0,
+      "w_late_night": 4.0,
+      "w_fragmentation": 1.0,
+      "w_context_switch": 0.5,
+      "w_morning_violation": 2.0
+    }
+  }
+}

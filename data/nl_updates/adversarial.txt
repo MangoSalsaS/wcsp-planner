@@ -1,0 +1,9 @@
+# Out-of-grammar / out-of-instance lines. The parser must REJECT all of
+# these with a ParseError. Used to test parser robustness.
+extend nonexistent_event by 30min
+fizzle yoga
+extend yoga by 30 megamin
+move cs221_hw to whenever before noon
+add foo at lunchtime
+extend yoga by 25min
+block 9am to 10am on funday

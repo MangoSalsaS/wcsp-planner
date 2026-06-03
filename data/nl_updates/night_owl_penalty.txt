@@ -1,0 +1,4 @@
+# night_owl_penalty scenario updates
+extend client_call by 30min
+cancel yoga
+move cs221_hw to thu before 22:00

@@ -1,0 +1,4 @@
+# gym_focused scenario updates
+move project_a to sun before 18:00
+cancel team_sync
+add sat_run at 9am on sat for 1h as exercise

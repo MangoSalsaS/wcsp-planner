@@ -1,0 +1,6 @@
+# crammed_week scenario updates
+extend interview by 30min
+add wed_lunch at 12pm on wed for 1h as meal
+block 16:00 to 18:00 on thu
+move project_b to sat before 22:00
+cancel standup_f

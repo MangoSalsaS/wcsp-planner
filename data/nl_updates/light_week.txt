@@ -1,0 +1,4 @@
+# light_week scenario updates
+extend dinner_friend by 1h
+shorten dinner_friend by 30min
+cancel standup_w

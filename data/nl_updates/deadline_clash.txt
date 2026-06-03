@@ -1,0 +1,4 @@
+# deadline_clash scenario updates
+move cs231_hw to fri before 22:00
+cancel haircut
+extend yoga by 30min

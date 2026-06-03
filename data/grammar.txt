@@ -1,0 +1,32 @@
+# Personal Planning DSL — controlled grammar for schedule updates.
+#
+# One update per line. Lines starting with '#' or empty lines are ignored.
+# Tokens are whitespace-separated. Identifiers are case-sensitive and must
+# match an event/task name in the target instance.
+#
+# Grammar (EBNF-ish):
+#
+#   update     := extend | shorten | cancel | add | move | block
+#
+#   extend     := "extend"  <event> "by" <duration>
+#   shorten    := "shorten" <event> "by" <duration>
+#   cancel     := "cancel"  <event> [ "on" <day> ]
+#   add        := "add"     <name>  "at" <time> [ "on" <day> ]
+#                  "for" <duration> [ "as" <category> ]
+#   move       := "move"    <task>  "to" <day> [ "before" <time> ]
+#   block      := "block"   <time>  "to" <time> [ "on" <day> ]
+#
+#   <event>    := identifier matching some instance.event.name
+#   <task>     := identifier matching some instance.task.name
+#   <name>     := snake_case identifier (new event name)
+#   <duration> := <int> ("min" | "h")           e.g. 30min, 2h
+#   <time>     := <int> [ ":" <int> ] [ "am" | "pm" ]
+#                                              e.g. 14:00, 3pm, 9:30am
+#   <day>      := mon | tue | wed | thu | fri | sat | sun
+#   <category> := study | work | errand | exercise | social | meal | other
+#
+# Notes:
+# - Durations must be a multiple of 30 minutes (the slot size).
+# - "on <day>" is optional for verbs whose target has an unambiguous day
+#   already (e.g. event names are unique within an instance).
+# - "block" inserts a synthetic event named "block_<day>_<HHMM>".

@@ -1,0 +1,5 @@
+# medium_week_1 scenario updates
+extend team_sync by 30min
+cancel standup_t
+cancel yoga
+move read_paper to fri before 18:00

@@ -1,0 +1,4 @@
+# morning_pref scenario updates
+block 14:00 to 16:00 on wed
+cancel dentist
+move project_a to sat before 18:00
